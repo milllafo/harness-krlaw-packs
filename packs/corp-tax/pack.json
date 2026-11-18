@@ -2,8 +2,8 @@
   "id": "corp-tax",
   "title": "회사 · 세무 장부",
   "format": 1,
-  "version": 1,
-  "checked_at": "2026-11-11",
+  "version": 2,
+  "checked_at": "2026-11-18",
   "scope": {
     "covers": [
       "상법 — 제33조(상업장부등의 보존)",
