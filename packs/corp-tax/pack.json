@@ -2,8 +2,8 @@
   "id": "corp-tax",
   "title": "회사 · 세무 장부",
   "format": 1,
-  "version": 2,
-  "checked_at": "2026-12-02",
+  "version": 3,
+  "checked_at": "2026-12-09",
   "scope": {
     "covers": [
       "상법 — 제33조(상업장부등의 보존)",
@@ -29,8 +29,8 @@
       "law_id": "001586"
     },
     "소득세법 시행령": {
-      "ef": "2026-10-01",
-      "promulgated": "2026-09-30",
+      "ef": "2026-12-03",
+      "promulgated": "2026-12-01",
       "law_id": "003956"
     }
   },
@@ -133,59 +133,52 @@
     },
     {
       "id": "INCOMETAX-ENF-12",
-      "ef": "2026-12-03",
-      "promulgated": "2026-12-01",
-      "changes": true,
-      "what": "글자"
-    },
-    {
-      "id": "INCOMETAX-ENF-12",
       "ef": "2027-01-01",
       "promulgated": "2022-03-08",
-      "changes": true,
-      "what": "글자"
+      "changes": false,
+      "what": ""
     },
     {
       "id": "INCOMETAX-ENF-12",
       "ef": "2027-01-01",
       "promulgated": "2022-12-31",
-      "changes": true,
-      "what": "글자"
+      "changes": false,
+      "what": ""
     },
     {
       "id": "INCOMETAX-ENF-12",
       "ef": "2027-01-01",
       "promulgated": "2024-12-31",
-      "changes": true,
-      "what": "글자"
+      "changes": false,
+      "what": ""
     },
     {
       "id": "INCOMETAX-ENF-12",
       "ef": "2027-01-01",
       "promulgated": "2025-02-28",
-      "changes": true,
-      "what": "글자"
+      "changes": false,
+      "what": ""
     },
     {
       "id": "INCOMETAX-ENF-12",
       "ef": "2027-01-01",
       "promulgated": "2025-12-30",
-      "changes": true,
-      "what": "글자"
+      "changes": false,
+      "what": ""
     },
     {
       "id": "INCOMETAX-ENF-12",
       "ef": "2027-01-01",
       "promulgated": "2026-02-27",
-      "changes": true,
-      "what": "글자"
+      "changes": false,
+      "what": ""
     },
     {
       "id": "INCOMETAX-ENF-12",
       "ef": "2028-01-01",
       "promulgated": "2025-02-28",
-      "changes": true,
-      "what": "글자"
+      "changes": false,
+      "what": ""
     }
   ]
 }

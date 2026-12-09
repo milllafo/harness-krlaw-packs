@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-09",
   "packs": {
     "ad-general": {
       "version": 3,
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-09",
       "files": {
-        "packs/ad-general/pack.json": "a06c8e9c17fd37b3bc94f47fc222dbb2ca4d8853bacdc7792043186d532336ff",
+        "packs/ad-general/pack.json": "ed23b35e7fd2e49392154f2a2def3d933d3533f14ad4c213c52260feadc0cba8",
         "packs/ad-general/basis.csv": "0671a8922e61a32ed53b16d548c73f27dacf749f4bc32c9c6b506ef3d954fba9",
         "packs/ad-general/text/ADV-2.txt": "8a15b269ca9325a084ed3476a085fe92593a881e0d3e4504b7fad6b9fa08bddc",
         "packs/ad-general/text/ADV-3.txt": "a5c4c86458136ec7b627410bfe5e48530974bffdf5609e6cbaa022ec6c6c3188",
@@ -29,9 +29,9 @@
     },
     "admin": {
       "version": 2,
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-09",
       "files": {
-        "packs/admin/pack.json": "ff51f74d9e28a3a5236724e438fc3d1f501ee0223bb197b20561898030335877",
+        "packs/admin/pack.json": "a5c376bbdc78afd24501e132e4cd75fb2c3110c126c50a8c46ff2b476c35bce5",
         "packs/admin/basis.csv": "b0d2bc7cf2466bf7c3a53ee1615948c79f391277cb9cd303360abd418b57a862",
         "packs/admin/text/ADMIN-17.txt": "a1a410ad3f8ea9f94558e08242a90f2edfb4906c2093d86be46db9e78e0b49af",
         "packs/admin/text/ADMIN-19.txt": "776defdb3897cc18d5b6270fcb4c1943c3e94b0c23824e2d21b689a0a27ca0ad",
@@ -47,9 +47,9 @@
     },
     "contract": {
       "version": 2,
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-09",
       "files": {
-        "packs/contract/pack.json": "ea0ce6baeca278fefd945d6c56ede16a9f8c13d45caca20184d233df021b405d",
+        "packs/contract/pack.json": "a4364a9df1ce965e9c35d5e0f8d5cf6575d1bc1060d86443413fb466c2d9c725",
         "packs/contract/basis.csv": "05940c7ee71d2cd71bd9c241fb60e12678ca6aac4ad7b92bddd560fff0904984",
         "packs/contract/text/CIVIL-103.txt": "9e695f34d18be2827615b77536b64ef9fe7899bfdf0c5ecb097bc8a6a58a027f",
         "packs/contract/text/CIVIL-104.txt": "6ba60de54ac1fb6f52399bcccee10e8ab4a8f3076c9b2339a8b321ea7484d3b0",
@@ -66,21 +66,21 @@
       }
     },
     "corp-tax": {
-      "version": 2,
-      "checked_at": "2026-12-02",
+      "version": 3,
+      "checked_at": "2026-12-09",
       "files": {
-        "packs/corp-tax/pack.json": "551617368bcd2da337591e2c3838dffacec8ee452d5d330adea820280482023b",
-        "packs/corp-tax/basis.csv": "d2fe59fe34afd21463a33890f4d2fb5f62148936b53f908dbed0f1b47c269b98",
+        "packs/corp-tax/pack.json": "c3ca57054f6ab850583b820e088fb8a1271c32e30a8169c8bf391ec185254cc6",
+        "packs/corp-tax/basis.csv": "789a7e0320e7b6d2ef6058f9c677c4c84556d87fd1acb8d40704abe34e774ef5",
         "packs/corp-tax/text/COMM-33.txt": "f5aaaae50595a6cc548bd5d4ce505f0e1ca5e37421b04f4944b43785f721635e",
-        "packs/corp-tax/text/INCOMETAX-ENF-12.txt": "ea5dd40ca6f959b3ef88d4906294a27f63c5718a798b7ff6dc37c2659a523ba3",
+        "packs/corp-tax/text/INCOMETAX-ENF-12.txt": "23d5ca309d4e46b26d1ced42457fea4e453b73ebdb19963151341cf57427cd98",
         "packs/corp-tax/text/TAX-85-3.txt": "1a7caf01cf8bfeb7973cda9610a993a9d57d15e36cd2cee8ec95a66cefa9a873"
       }
     },
     "labor": {
       "version": 3,
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-09",
       "files": {
-        "packs/labor/pack.json": "44461edb744faf9bcab5af87098a460c95c0060836aceb936ccf9009b9480e0b",
+        "packs/labor/pack.json": "74fb0849b70ac107551e0415663600d4583ad0129e5e4dcc357190daf500f5e0",
         "packs/labor/basis.csv": "cb607c3de02bdc8295b68d4685d94a6158082bcc459e045f37bc6d206cdbed19",
         "packs/labor/text/AGE-4-4.txt": "a4b4722a1a19c312f7fc146eb12a630bdb25820bbb73989a6a0c4a6ce63d8e4d",
         "packs/labor/text/DISCRIM-10.txt": "46d31ae2d639188f8b8259139291b04854895222aae46826e7ba7d0e0f68fa69",
@@ -101,9 +101,9 @@
     },
     "personal-info": {
       "version": 2,
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-09",
       "files": {
-        "packs/personal-info/pack.json": "da2f09944b2b2a6630cdc414c5395da5248e4b2face09d31036e72bcc45e8cfe",
+        "packs/personal-info/pack.json": "1731322ee562eef548c3261c22e60c6a81c565e9427b95bf4948c09b5724f421",
         "packs/personal-info/basis.csv": "2d5fa52a2ccceec274de48ed8cb86dd322714d882eab76c467ef528ad3018c23",
         "packs/personal-info/text/PIPA-15.txt": "8c87abad370fbd57a8187a66c32ad9927230fa8bfae585d7e585690ce9874d4a",
         "packs/personal-info/text/PIPA-21.txt": "2382f657dbe4f757e24edf6c71333bcae656d1ff7393820c045af583b6460d03",
@@ -114,9 +114,9 @@
     },
     "safety": {
       "version": 2,
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-09",
       "files": {
-        "packs/safety/pack.json": "4764df5364c4d1fd471dabfa547aed0b44aff6cceb8be3a382ff044a4a597a4b",
+        "packs/safety/pack.json": "e6aa3d622901aa22ebd7b8a476015a02d4c4b52b1296d6a6cfe9ceb7e1b9c533",
         "packs/safety/basis.csv": "c6dd09eba4daeb9a6db8241333c3ee1344da784632eaa0965fe745406955b439",
         "packs/safety/text/FIRE-24.txt": "3e5baf094b23e8552e5e9d92eef1e2d30f833936d0c464b5381a49fee28e83c4",
         "packs/safety/text/OSH-17.txt": "4eada06ad3a34f0a357c80eea4027e141f71ed32bd15cb207d0a766ff0960566",
